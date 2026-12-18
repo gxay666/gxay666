@@ -14,7 +14,7 @@
 ### [SO-101 双视角抓放](https://github.com/gxay666/so101_pick_place)
 
 **SO-101 · LeRobot · ACT**  
-用主从臂遥操作采集顶视和腕部示范，再训练 ACT。仓库包含自测脚本、LeRobot 补丁和真机试验记录。
+用主从臂遥操作录制顶视和腕部视频，采集 20 条示范，再训练 ACT。仓库包含自测脚本、LeRobot 补丁和真机试验记录。
 
 [安装与自测](https://github.com/gxay666/so101_pick_place#setup) · [设备与录制](https://github.com/gxay666/so101_pick_place#record) · [训练与评估](https://github.com/gxay666/so101_pick_place#train)
 
@@ -37,17 +37,12 @@
 **MuJoCo · LeRobot · 模仿学习**  
 用逆运动学专家生成抓放示范，在同一任务中对 ACT、Diffusion Policy 和 SmolVLA 做闭环评测。
 
-[运行与评测入口](https://github.com/gxay666/robot_arm_sim#readme) · [仿真代码](https://github.com/gxay666/robot_arm_sim/tree/main/simulations)
+[ACT 仿真演示](https://github.com/gxay666/robot_arm_sim/blob/main/simulations/so101/results/policies/act/evaluations/act-final.mp4) · [运行与评测入口](https://github.com/gxay666/robot_arm_sim#readme) · [仿真代码](https://github.com/gxay666/robot_arm_sim/tree/main/simulations)
 
 <a id="toolkit"></a>
 
 ## 技术栈与学习记录
 
-<img width="38" alt="Python" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" />
-<img width="38" alt="C" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/C.svg" />
-<img width="38" alt="C++" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CPP.svg" />
-<img width="38" alt="Linux" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" />
-<img width="38" alt="ROS 2" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/ROS-Dark.svg" />
-<img width="38" alt="PyTorch" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PyTorch-Dark.svg" />
+<p><img width="38" alt="Python" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" /> <img width="38" alt="C" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/C.svg" /> <img width="38" alt="C++" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CPP.svg" /> <img width="38" alt="Linux" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" /> <img width="38" alt="ROS 2" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/ROS-Dark.svg" /> <img width="38" alt="PyTorch" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PyTorch-Dark.svg" /></p>
 
 [ROS 2 学习记录](https://github.com/gxay666/ros2_learning) · [RKNN 实验](https://github.com/gxay666/rknn_learning) · [嵌入式 Linux 与端侧 AI](https://github.com/gxay666/embedded-linux-and-edge-ai)
